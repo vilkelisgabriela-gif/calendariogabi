@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Meu Calendário</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>📅 Meu Calendário</h1>
+
+<div class="today" id="today"></div>
+
+</header>
+
+<div class="container">
+
+<aside>
+
+<h2>Painel</h2>
+
+<button id="btnCalendar">Calendário</button>
+
+<button id="btnTasks">Tarefas</button>
+
+<button id="btnGoals">Metas</button>
+
+<button id="btnHabits">Hábitos</button>
+
+</aside>
+
+<main>
+
+<section id="calendarSection">
+
+<div class="calendar-header">
+
+<button id="prevMonth">◀</button>
+
+<h2 id="monthYear"></h2>
+
+<button id="nextMonth">▶</button>
+
+</div>
+
+<div class="weekdays">
+
+<div>Dom</div>
+<div>Seg</div>
+<div>Ter</div>
+<div>Qua</div>
+<div>Qui</div>
+<div>Sex</div>
+<div>Sáb</div>
+
+</div>
+
+<div id="calendar"></div>
+
+</section>
+
+<section id="tasksSection" class="hidden">
+
+<h2>Tarefas</h2>
+
+<input
+type="text"
+id="taskInput"
+placeholder="Nova tarefa">
+
+<button id="addTask">
+
+Adicionar
+
+</button>
+
+<ul id="taskList"></ul>
+
+</section>
+
+<section id="goalsSection" class="hidden">
+
+<h2>Metas</h2>
+
+<p>Em breve...</p>
+
+</section>
+
+<section id="habitsSection" class="hidden">
+
+<h2>Hábitos</h2>
+
+<p>Em breve...</p>
+
+</section>
+
+</main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Meu Calendário</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>📅 Meu Calendário</h1>
+
+<div class="today" id="today"></div>
+
+</header>
+
+<div class="container">
+
+<aside>
+
+<h2>Painel</h2>
+
+<button id="btnCalendar">Calendário</button>
+
+<button id="btnTasks">Tarefas</button>
+
+<button id="btnGoals">Metas</button>
+
+<button id="btnHabits">Hábitos</button>
+
+</aside>
+
+<main>
+
+<section id="calendarSection">
+
+<div class="calendar-header">
+
+<button id="prevMonth">◀</button>
+
+<h2 id="monthYear"></h2>
+
+<button id="nextMonth">▶</button>
+
+</div>
+
+<div class="weekdays">
+
+<div>Dom</div>
+<div>Seg</div>
+<div>Ter</div>
+<div>Qua</div>
+<div>Qui</div>
+<div>Sex</div>
+<div>Sáb</div>
+
+</div>
+
+<div id="calendar"></div>
+
+</section>
+
+<section id="tasksSection" class="hidden">
+
+<h2>Tarefas</h2>
+
+<input
+type="text"
+id="taskInput"
+placeholder="Nova tarefa">
+
+<button id="addTask">
+
+Adicionar
+
+</button>
+
+<ul id="taskList"></ul>
+
+</section>
+
+<section id="goalsSection" class="hidden">
+
+<h2>Metas</h2>
+
+<p>Em breve...</p>
+
+</section>
+
+<section id="habitsSection" class="hidden">
+
+<h2>Hábitos</h2>
+
+<p>Em breve...</p>
+
+</section>
+
+</main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
